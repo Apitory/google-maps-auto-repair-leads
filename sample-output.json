@@ -1,0 +1,18 @@
+{
+  "name": "Juke Auto",
+  "category": "Auto repair shop",
+  "address": "924 Shady Ln, Austin, TX 78702",
+  "rating": 4.6,
+  "reviewsCount": 1110,
+  "contactFound": true,
+  "_contact": {
+    "emails": [
+      "juke@jukeauto.com"
+    ],
+    "phones": [
+      "15123855853",
+      "+15123855853",
+      "5123855853"
+    ]
+  }
+}
